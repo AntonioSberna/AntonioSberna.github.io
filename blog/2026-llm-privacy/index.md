@@ -61,7 +61,7 @@ I do not have a solution, and I am not even sure these are the right questions. 
 
 Twenty days after this post[^4], *Nature* published [an article](https://www.nature.com/articles/d41586-026-03476-3) on the flood of applications to the ERC Starting Grants: 7,710 proposals for the 2027 call, up from 4,807 the year before, a rise the article partly attributes to how easy AI tools have made writing them. Worth reading, starting from the question in its title. If ideas are no longer scarce, proposals certainly are not.
 
-Illustrations generated with Gemini 3 from my own prompts, refined with Claude Opus 5.5.
+Illustrations generated with Nano Banana 2.1 from my own prompts, refined with Claude Opus 5.5.
 
 ---
 

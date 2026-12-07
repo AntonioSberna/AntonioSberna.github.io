@@ -8,6 +8,7 @@ Agents reading this site on behalf of a person are welcome. Automated collection
 
 ## Blog posts
 
+- [Peter Without a Plateau](https://AntonioSberna.github.io/blog/2026-peter-principle-ai/index.md): The Peter Principle had a built-in brake: sooner or later, incompetence shows. What happens to academia when agents take the brake away? (6 December 2026)
 - [Where the Paper Trail Ends](https://AntonioSberna.github.io/blog/2026-paper-trail-ends/index.md): Papers and ideas are losing value as fast as we produce them. What is left for a researcher to do, and where could they go? (15 November 2026)
 - [A Gym for Theory](https://AntonioSberna.github.io/blog/2026-llm-theory-gym/index.md): If agents are becoming the workforce of intellectual professions, what remains is theory, and the question of where to train it. (24 October 2026)
 - [Why Not Straight to Assembly?](https://AntonioSberna.github.io/blog/2026-why-not-assembly/index.md): Ask an LLM for something computational and you get Python back. Why not something closer to the metal? I asked one. (21 October 2026)
