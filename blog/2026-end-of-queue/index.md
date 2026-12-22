@@ -3,9 +3,9 @@
 *Who answers for the agent, from an ID card to a house (1/3)*
 
 - Author: Antonio P. Sberna (Research fellow in Structural Engineering, University of Chieti-Pescara)
-- Published: 15 December 2026, Pescara
+- Published: 19 December 2026, Pescara
 - Web page: https://AntonioSberna.github.io/blog/2026-end-of-queue/
-- License: CC BY 4.0 (https://AntonioSberna.github.io/license/). Cite as: Antonio P. Sberna, "The End of the Queue", 15 December 2026, https://AntonioSberna.github.io/blog/2026-end-of-queue/
+- License: CC BY 4.0 (https://AntonioSberna.github.io/license/). Cite as: Antonio P. Sberna, "The End of the Queue", 19 December 2026, https://AntonioSberna.github.io/blog/2026-end-of-queue/
 
 > The future may not arrive with neural jacks, but with a form that finally talks back.
 

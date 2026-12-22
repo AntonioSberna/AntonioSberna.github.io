@@ -3,9 +3,9 @@
 *Written by machines, sent by a human*
 
 - Author: Antonio P. Sberna (Research fellow in Structural Engineering, University of Chieti-Pescara)
-- Published: 17 December 2026, San Diego, US
+- Published: 20 December 2026, San Diego, US
 - Web page: https://AntonioSberna.github.io/blog/2026-xmas-cards/
-- License: CC BY 4.0 (https://AntonioSberna.github.io/license/). Cite as: Antonio P. Sberna, "Seven Christmas Cards", 17 December 2026, https://AntonioSberna.github.io/blog/2026-xmas-cards/
+- License: CC BY 4.0 (https://AntonioSberna.github.io/license/). Cite as: Antonio P. Sberna, "Seven Christmas Cards", 20 December 2026, https://AntonioSberna.github.io/blog/2026-xmas-cards/
 
 > Same prompt, seven LLMs, seven Christmas greetings. And an eighth one.
 
