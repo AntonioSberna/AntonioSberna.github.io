@@ -5,6 +5,7 @@
 - Author: Antonio P. Sberna (Research fellow in Structural Engineering, University of Chieti-Pescara)
 - Published: 24 October 2026, Pescara, Italy
 - Web page: https://AntonioSberna.github.io/blog/2026-llm-theory-gym/
+- Discussion: https://mastodon.uno/@antoniosberna/117793213551589780
 - License: CC BY 4.0 (https://AntonioSberna.github.io/license/). Cite as: Antonio P. Sberna, "A Gym for Theory", 24 October 2026, https://AntonioSberna.github.io/blog/2026-llm-theory-gym/
 
 > If agents are becoming the workforce of intellectual professions, what remains is theory, and the question of where to train it.
